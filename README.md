@@ -4,7 +4,21 @@ A Tableau Desktop group project for IS402 Data Visualization on hospital capacit
 
 *IS402 Data Visualization (2 SKS) · Semester 4, Even 2025/2026 · Group 9*
 
-<img src="figures/dashboard-01-hospital-distribution.png" width="900" alt="Dashboard 1 (UAS Gambar 6): hospital distribution map of Indonesia, province-by-class table (A to D), and Java versus outside-Java bar charts showing Class A and B referral hospitals concentrate in Java.">
+## Storyline
+
+The UAS answer PDF presents the project as a five-point Tableau Story (Gambar 11–15):
+
+<img src="figures/story-01-background.png" width="900" alt="Story Point 1 (UAS Gambar 11): Latar Belakang — why Class A and B referral hospitals and cold-chain logistics matter, and how the Java-centric distribution leaves blind spots outside Java.">
+
+<img src="figures/story-02-hospital-distribution.png" width="900" alt="Story Point 2 (UAS Gambar 12): Sentralisasi Fasilitas — hospital distribution map, province-by-class table, and Java versus outside-Java bars showing Class A and B referral hospitals concentrate in Java.">
+
+<img src="figures/story-03-service-load.png" width="900" alt="Story Point 3 (UAS Gambar 13): Dampak Kritis — beds-versus-services scatter plot, total services by province, workforce capacity by region and class, and a BOR trend line (2021–2024) comparing Java with outside Java.">
+
+<img src="figures/story-04-hub-recommendations.png" width="900" alt="Story Point 4 (UAS Gambar 14): Solusi Strategis — bubble map of provinces outside Java, Top-5 province bar chart, and beds-versus-services scatter plot identifying North Sumatra and South Sulawesi as priority hub sites.">
+
+<img src="figures/story-05-findings.png" width="900" alt="Story Point 5 (UAS Gambar 15): Temuan dan Rekomendasi — key findings on infrastructure inequality, crisis vulnerability, and workforce gaps, with recommendations for cold-chain hubs, distribution efficiency, and supporting infrastructure.">
+
+<sub>All story frames are extracted from <code>report/IS402-UAS-answer.pdf</code> (Gambar 11–15).</sub>
 
 ## Overview
 
@@ -28,7 +42,7 @@ The team prepared the data and built the workbook in Tableau Desktop 2025.3.2:
 - Merged Jakarta administrative cities into DKI Jakarta and added the new Papua provinces (DOB) by hand.
 - Assigned Geographic Roles and loaded the hospital flat file plus the BOR dataset, with `Propinsi`, `Kab`, and `Kelas` dimensions.
 - Derived `Wilayah` (Java vs outside Java) and a Province → Regency → Hospital hierarchy; used SUM for capacity and AVG for BOR, with Top N filters.
-- Built 13 worksheets and three dashboards, plus three calculated fields (`Wilayah`, hospitals-per-province ratio, BOR weekly date), nine filter actions, and one highlight action.
+- Built 13 worksheets, three dashboards, and a five-point Tableau Story, plus three calculated fields (`Wilayah`, hospitals-per-province ratio, BOR weekly date), nine filter actions, and one highlight action.
 
 ## Key results
 
@@ -43,21 +57,17 @@ The team prepared the data and built the workbook in Tableau Desktop 2025.3.2:
 - BOR outside Java peaks sharper and stays saturated longer than in Java (2021–2023).
 - Priority cold-chain hub sites: North Sumatra (202 hospitals, 23,813 beds, 7,281 services) and South Sulawesi (123 hospitals, 16,710 beds, 4,802 services).
 
-<img src="figures/dashboard-02-service-load.png" width="900" alt="Dashboard 2 (UAS Gambar 7): beds-versus-services scatter plot, total services by province, workforce capacity by region and class, and a BOR trend line (2021–2024) comparing Java with outside Java.">
-
-<img src="figures/dashboard-03-hub-recommendations.png" width="900" alt="Dashboard 3 (UAS Gambar 8): bubble map of provinces outside Java, Top-5 province bar chart, and beds-versus-services scatter plot identifying North Sumatra and South Sulawesi as priority hub sites.">
-
-<sub>All dashboard images are extracted from <code>report/IS402-UAS-answer.pdf</code> (Gambar 6–8).</sub>
-
 ## Repository contents
 
 ```
 report/IS402-final-report.docx               52-page final report
 report/IS402-UAS-answer.pdf                  UAS answers (4 questions) with dashboard screenshots
 tableau/indonesian-hospital-dashboard.twbx   packaged Tableau workbook
-figures/dashboard-01-hospital-distribution.png
-figures/dashboard-02-service-load.png
-figures/dashboard-03-hub-recommendations.png
+figures/story-01-background.png
+figures/story-02-hospital-distribution.png
+figures/story-03-service-load.png
+figures/story-04-hub-recommendations.png
+figures/story-05-findings.png
 data/README.md
 ```
 
@@ -75,5 +85,5 @@ Group 9, IS402 Data Visualization (2 SKS), semester 4, Even 2025/2026: Haris Alf
 
 - The hospital table is one cross-sectional SIRS snapshot from Kaggle, not primary or official Kementerian Kesehatan data, and does not update.
 - BOR covers 2021–2023 COVID-19 occupancy only; the dashboards are not a real-time monitoring tool.
-- The storyline is a narrative sequence of the three dashboards; the workbook has no Tableau Story object.
+- The storyline is a five-point Tableau Story (storyboard) built on the three dashboards.
 - Hub sites are prioritized from provincial load and referral capacity, not a transport or cost model.
