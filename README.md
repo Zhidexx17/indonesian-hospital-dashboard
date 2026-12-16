@@ -4,7 +4,7 @@ A Tableau Desktop group project for IS402 Data Visualization on hospital capacit
 
 *IS402 Data Visualization (2 SKS) · Semester 4, Even 2025/2026 · Group 9*
 
-<img src="figures/dashboard-01-hospital-distribution.png" width="900" alt="Dashboard 1: hospital distribution map of Indonesia, Class A to D breakdown by province, and Java versus outside-Java comparison showing that referral hospitals concentrate in Java.">
+<img src="figures/dashboard-01-hospital-distribution.png" width="900" alt="Dashboard 1 (UAS Gambar 6): hospital distribution map of Indonesia, province-by-class table (A to D), and Java versus outside-Java bar charts showing Class A and B referral hospitals concentrate in Java.">
 
 ## Overview
 
@@ -43,9 +43,11 @@ The team prepared the data and built the workbook in Tableau Desktop 2025.3.2:
 - BOR outside Java peaks sharper and stays saturated longer than in Java (2021–2023).
 - Priority cold-chain hub sites: North Sumatra (202 hospitals, 23,813 beds, 7,281 services) and South Sulawesi (123 hospitals, 16,710 beds, 4,802 services).
 
-<img src="figures/dashboard-02-service-load.png" width="900" alt="Dashboard 2: service load scatter plot, workforce by region and class, and weekly BOR line chart comparing Java with outside Java.">
+<img src="figures/dashboard-02-service-load.png" width="900" alt="Dashboard 2 (UAS Gambar 7): beds-versus-services scatter plot, total services by province, workforce capacity by region and class, and a BOR trend line (2021–2024) comparing Java with outside Java.">
 
-<img src="figures/dashboard-03-hub-recommendations.png" width="900" alt="Dashboard 3: symbol map of provinces outside Java, Top-5 province bar chart, and beds-versus-services scatter plot identifying North Sumatra and South Sulawesi as priority hub sites.">
+<img src="figures/dashboard-03-hub-recommendations.png" width="900" alt="Dashboard 3 (UAS Gambar 8): bubble map of provinces outside Java, Top-5 province bar chart, and beds-versus-services scatter plot identifying North Sumatra and South Sulawesi as priority hub sites.">
+
+<sub>All dashboard images are extracted from <code>report/IS402-UAS-answer.pdf</code> (Gambar 6–8).</sub>
 
 ## Repository contents
 
